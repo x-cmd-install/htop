@@ -24,6 +24,16 @@ Total: **39,402** lines of code across **287** files in the top 5 languages.
 | Lua | 607 | 13 | 67 | 1 |
 | Automake | 475 | 19 | 54 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **5.3 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/htop-dev/htop>
@@ -38,22 +48,22 @@ Total: **39,402** lines of code across **287** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,485 · **Forks**: 672 · **Open issues**: 862 · **Contributors**: 250
+- **Stars**: 8,488 · **Forks**: 671 · **Open issues**: 862 · **Contributors**: 250
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 973 · **Open PRs**: 109 · **Closed issues**: 588 · **Open issues**: 274 · **Commits**: 3969
+- **Releases**: 22 · **Merged PRs**: 973 · **Open PRs**: 111 · **Closed issues**: 588 · **Open issues**: 274 · **Commits**: 3969
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 1 | 17 | 1 | 8 | 3 |
-| last60d | 2026-09-30 | 0 | 5 | 23 | 4 | 11 | 11 |
-| 90d | 2026-08-31 | 0 | 15 | 28 | 6 | 12 | 31 |
-| last180d | 2026-06-02 | 2 | 46 | 44 | 19 | 19 | 92 |
-| 360d | 2025-12-04 | 4 | 130 | 56 | 60 | 38 | 276 |
-| last720d | 2024-12-09 | 6 | 243 | 75 | 125 | 75 | 782 |
+| 30d | 2026-10-31 | 0 | 1 | 19 | 1 | 8 | 3 |
+| last60d | 2026-10-01 | 0 | 5 | 25 | 4 | 11 | 11 |
+| 90d | 2026-09-01 | 0 | 15 | 30 | 6 | 12 | 31 |
+| last180d | 2026-06-03 | 2 | 45 | 46 | 19 | 19 | 92 |
+| 360d | 2025-12-05 | 4 | 130 | 58 | 60 | 38 | 276 |
+| last720d | 2024-12-10 | 6 | 243 | 77 | 125 | 75 | 781 |
 
 ## Release assets
 
@@ -71,4 +81,4 @@ Install metadata for htop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:49:56Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:20:30Z._
