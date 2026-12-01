@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,488 · **Forks**: 671 · **Open issues**: 862 · **Contributors**: 250
+- **Stars**: 8,492 · **Forks**: 672 · **Open issues**: 862 · **Contributors**: 250
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 973 · **Open PRs**: 111 · **Closed issues**: 588 · **Open issues**: 274 · **Commits**: 3969
+- **Releases**: 22 · **Merged PRs**: 973 · **Open PRs**: 112 · **Closed issues**: 588 · **Open issues**: 274 · **Commits**: 3969
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 1 | 19 | 1 | 8 | 3 |
-| last60d | 2026-10-01 | 0 | 5 | 25 | 4 | 11 | 11 |
-| 90d | 2026-09-01 | 0 | 15 | 30 | 6 | 12 | 31 |
-| last180d | 2026-06-03 | 2 | 45 | 46 | 19 | 19 | 92 |
-| 360d | 2025-12-05 | 4 | 130 | 58 | 60 | 38 | 276 |
-| last720d | 2024-12-10 | 6 | 243 | 77 | 125 | 75 | 781 |
+| 30d | 2026-11-01 | 0 | 1 | 19 | 1 | 8 | 3 |
+| last60d | 2026-10-02 | 0 | 5 | 26 | 4 | 11 | 11 |
+| 90d | 2026-09-02 | 0 | 15 | 31 | 6 | 12 | 31 |
+| last180d | 2026-06-04 | 2 | 45 | 47 | 19 | 19 | 92 |
+| 360d | 2025-12-06 | 4 | 129 | 59 | 60 | 37 | 276 |
+| last720d | 2024-12-11 | 6 | 243 | 78 | 125 | 75 | 780 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for htop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:20:30Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:59:37Z._
