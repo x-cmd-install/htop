@@ -14,13 +14,13 @@ x install htop
 
 ## Code insight
 
-Total: **39,416** lines of code across **287** files in the top 5 languages.
+Total: **39,471** lines of code across **287** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 31,940 | 2,426 | 6,250 | 132 |
-| CHeader | 4,973 | 1,265 | 2,117 | 151 |
-| Autoconf | 1,100 | 0 | 17 | 2 |
+| C | 31,987 | 2,436 | 6,259 | 132 |
+| CHeader | 4,974 | 1,273 | 2,118 | 151 |
+| Autoconf | 1,107 | 0 | 17 | 2 |
 | Lua | 607 | 13 | 67 | 1 |
 | Automake | 475 | 19 | 54 | 1 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.5.3` (2026-08-16)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-07
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 8,499 · **Forks**: 673 · **Open issues**: 862 · **Contributors**: 250
+- **Stars**: 8,501 · **Forks**: 677 · **Open issues**: 862 · **Contributors**: 253
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 975 · **Open PRs**: 112 · **Closed issues**: 588 · **Open issues**: 274 · **Commits**: 3973
+- **Releases**: 22 · **Merged PRs**: 980 · **Open PRs**: 110 · **Closed issues**: 593 · **Open issues**: 269 · **Commits**: 3986
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 3 | 16 | 1 | 7 | 0 |
-| last60d | 2026-10-07 | 0 | 7 | 23 | 4 | 10 | 0 |
-| 90d | 2026-09-07 | 0 | 17 | 31 | 5 | 12 | 0 |
-| last180d | 2026-06-09 | 2 | 47 | 47 | 19 | 18 | 0 |
-| 360d | 2025-12-11 | 4 | 130 | 59 | 60 | 36 | 0 |
-| last720d | 2024-12-16 | 6 | 245 | 77 | 125 | 73 | 771 |
+| 30d | 2026-11-08 | 0 | 8 | 15 | 5 | 3 | 13 |
+| last60d | 2026-10-09 | 0 | 12 | 22 | 7 | 5 | 22 |
+| 90d | 2026-09-09 | 0 | 22 | 29 | 9 | 8 | 38 |
+| last180d | 2026-06-11 | 2 | 52 | 45 | 23 | 14 | 102 |
+| 360d | 2025-12-13 | 4 | 135 | 57 | 64 | 31 | 287 |
+| last720d | 2024-12-18 | 6 | 250 | 74 | 130 | 68 | 782 |
 
 ## Release assets
 
@@ -71,6 +71,25 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [htop-3.5.3.tar.xz](https://github.com/htop-dev/htop/releases/download/3.5.3/htop-3.5.3.tar.xz) | 464.5 KiB | `other` |
 | [htop-3.5.3.tar.xz.sha256](https://github.com/htop-dev/htop/releases/download/3.5.3/htop-3.5.3.tar.xz.sha256) | 84 B | `other` |
+
+## Distribution status
+
+Reported by **177** distros on [repology.org](https://repology.org/project/htop). **69** are ✅ on the latest upstream release, **91** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.5.3` | ✅ latest |
+| Debian 14 | `3.5.3` | ✅ latest |
+| Debian 13 | `3.4.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.4.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.3.0` | ⚠️ outdated |
+| Arch | `3.5.3` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `3.5.3` | ✅ latest |
+| Nix unstable | `3.5.3` | ✅ latest |
+| Void | `3.5.3` | ✅ latest |
+| Alpine edge | `3.5.3` | ✅ latest |
+| openSUSE Tumbleweed | `3.5.3` | ✅ latest |
 
 ## Improve this data
 
@@ -81,4 +100,4 @@ Install metadata for htop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:26:23Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:20:25Z._
