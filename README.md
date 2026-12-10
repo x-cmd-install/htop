@@ -14,11 +14,11 @@ x install htop
 
 ## Code insight
 
-Total: **39,613** lines of code across **287** files in the top 5 languages.
+Total: **39,614** lines of code across **287** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 32,117 | 2,436 | 6,277 | 132 |
+| C | 32,118 | 2,436 | 6,277 | 132 |
 | CHeader | 4,977 | 1,274 | 2,119 | 151 |
 | Autoconf | 1,116 | 0 | 17 | 2 |
 | Lua | 607 | 13 | 67 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.5.3` (2026-08-16)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 8,505 · **Forks**: 678 · **Open issues**: 863 · **Contributors**: 253
+- **Stars**: 8,507 · **Forks**: 678 · **Open issues**: 863 · **Contributors**: 254
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 981 · **Open PRs**: 110 · **Closed issues**: 593 · **Open issues**: 270 · **Commits**: 3996
+- **Releases**: 22 · **Merged PRs**: 982 · **Open PRs**: 110 · **Closed issues**: 594 · **Open issues**: 269 · **Commits**: 3998
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 9 | 15 | 5 | 4 | 22 |
-| last60d | 2026-10-10 | 0 | 13 | 22 | 7 | 6 | 31 |
-| 90d | 2026-09-10 | 0 | 23 | 29 | 9 | 9 | 47 |
-| last180d | 2026-06-12 | 2 | 53 | 45 | 23 | 15 | 111 |
-| 360d | 2025-12-14 | 4 | 136 | 57 | 64 | 32 | 296 |
-| last720d | 2024-12-19 | 6 | 250 | 74 | 130 | 69 | 792 |
+| 30d | 2026-11-10 | 0 | 10 | 15 | 5 | 4 | 22 |
+| last60d | 2026-10-11 | 0 | 14 | 22 | 7 | 6 | 32 |
+| 90d | 2026-09-11 | 0 | 23 | 29 | 9 | 9 | 48 |
+| last180d | 2026-06-13 | 2 | 54 | 45 | 23 | 15 | 112 |
+| 360d | 2025-12-15 | 4 | 137 | 57 | 64 | 32 | 297 |
+| last720d | 2024-12-20 | 6 | 251 | 74 | 131 | 68 | 793 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for htop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:05:43Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T17:05:56Z._
