@@ -1,45 +1,38 @@
-- repo: kali_rolling
+- repo: openindiana
+  subrepo: hipster
+  srcname: htop
+  binname: diagnostic/htop
+  visiblename: htop
+  version: 3.5.3
+  origversion: null
+  status: newest
+  summary: htop - an interactive process viewer for Unix
+  categories:
+    - Applications/System Utilities
+- repo: alpine_3_18
   subrepo: main
   srcname: htop
-  binnames:
-    - htop
-  visiblename: htop
-  version: 3.5.3
-  origversion: 3.5.3-1
-  status: newest
-  maintainers:
-    - dlange@debian.org
-    - ginggs@debian.org
-    - jackyf@debian.org
-  categories:
-    - utils
-- repo: mx_25_testing
-  srcname: htop
-  binnames:
-    - htop
-  visiblename: htop
-  version: 3.5.3
-  origversion: 3.5.3-1~mx25+1
-  status: newest
-  maintainers:
-    - stevep@mxlinux.org
-    - ginggs@debian.org
-    - jackyf@debian.org
-  categories:
-    - utils
-- repo: adelie_current
-  subrepo: user
-  srcname: htop
-  binname: htop-dbg
-  visiblename: htop-dbg
-  version: 3.4.0_git20240813
-  origversion: 3.4.0_git20240813-r0
+  binname: htop-doc
+  visiblename: htop-doc
+  version: 3.2.2
+  origversion: 3.2.2-r1
   status: outdated
-  summary: Interactive process viewer (debug symbols)
+  summary: Interactive process viewer (documentation)
   maintainers:
-    - awilfox@adelielinux.org
+    - clandmeter@alpinelinux.org
   licenses:
-    - GPL-2.0+
+    - GPL-2.0-or-later
+- repo: nix_stable_25_11
+  srcname: htop-vim
+  visiblename: htop-vim
+  version: 3.4.0
+  origversion: null
+  status: outdated
+  summary: Interactive process viewer, with vim-style keybindings
+  maintainers:
+    - thiagokokada@gmail.com
+  licenses:
+    - GPL-2.0-only
 - repo: adelie_current
   subrepo: user
   srcname: htop
@@ -49,6 +42,19 @@
   origversion: 3.4.0_git20240813-r0
   status: outdated
   summary: Interactive process viewer
+  maintainers:
+    - awilfox@adelielinux.org
+  licenses:
+    - GPL-2.0+
+- repo: adelie_current
+  subrepo: user
+  srcname: htop
+  binname: htop-dbg
+  visiblename: htop-dbg
+  version: 3.4.0_git20240813
+  origversion: 3.4.0_git20240813-r0
+  status: outdated
+  summary: Interactive process viewer (debug symbols)
   maintainers:
     - awilfox@adelielinux.org
   licenses:
@@ -88,19 +94,6 @@
     - clandmeter@alpinelinux.org
   licenses:
     - GPL-2.0-or-later
-- repo: alpine_3_18
-  subrepo: main
-  srcname: htop
-  binname: htop-doc
-  visiblename: htop-doc
-  version: 3.2.2
-  origversion: 3.2.2-r1
-  status: outdated
-  summary: Interactive process viewer (documentation)
-  maintainers:
-    - clandmeter@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
 - repo: alpine_3_19
   subrepo: main
   srcname: htop
@@ -283,6 +276,21 @@
     - miyopan@e.email
   licenses:
     - GPL-2.0-or-later
+- repo: openeuler_25_03
+  srcname: htop
+  binnames:
+    - htop
+    - htop-debuginfo
+    - htop-debugsource
+  visiblename: htop
+  version: 3.3.0
+  origversion: 3.3.0-1.oe2503
+  status: outdated
+  summary: htop - an interactive process viewer
+  licenses:
+    - GPLv2
+  categories:
+    - Unspecified
 - repo: alpine_edge
   subrepo: main
   srcname: htop
@@ -389,6 +397,17 @@
     - fallback-mnt-aosc@repology
   categories:
     - utils
+- repo: epel_7
+  srcname: htop
+  visiblename: htop
+  version: 2.2.0
+  origversion: 2.2.0-3.el7
+  status: outdated
+  summary: Interactive process viewer
+  licenses:
+    - GPLv2+
+  categories:
+    - Unspecified
 - repo: apertis_v2023
   subrepo: v2023/development
   srcname: htop
@@ -723,17 +742,6 @@
     - jackyf@debian.org
   categories:
     - utils
-- repo: epel_7
-  srcname: htop
-  visiblename: htop
-  version: 2.2.0
-  origversion: 2.2.0-3.el7
-  status: outdated
-  summary: Interactive process viewer
-  licenses:
-    - GPLv2+
-  categories:
-    - Unspecified
 - repo: epel_8
   srcname: htop
   visiblename: htop
@@ -787,13 +795,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - sys-process
-- repo: homebrew
-  srcname: htop
-  visiblename: htop
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Improved top (interactive process viewer)
 - repo: fedora_40
   subrepo: release
   srcname: htop
@@ -908,6 +909,17 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
+- repo: openindiana
+  subrepo: hipster
+  srcname: htop
+  binname: diagnostic/htop
+  visiblename: htop
+  version: 3.5.1
+  origversion: null
+  status: legacy
+  summary: htop - an interactive process viewer for Unix
+  categories:
+    - Applications/System Utilities
 - repo: freebsd
   srcname: sysutils/htop
   binname: htop
@@ -954,6 +966,66 @@
   origversion: null
   status: newest
   summary: Interactive process viewer
+- repo: gobolinux
+  srcname: Htop
+  visiblename: Htop
+  version: 3.3.0
+  origversion: null
+  status: outdated
+  summary: Top-like process viewer for Linux
+  licenses:
+    - GNU GPL 2
+- repo: homebrew
+  srcname: htop
+  visiblename: htop
+  version: 3.5.3
+  origversion: null
+  status: newest
+  summary: Improved top (interactive process viewer)
+- repo: homebrew
+  srcname: htop
+  visiblename: htop
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Improved top (interactive process viewer)
+- repo: kali_rolling
+  subrepo: main
+  srcname: htop
+  binnames:
+    - htop
+  visiblename: htop
+  version: 3.5.3
+  origversion: 3.5.3-1
+  status: newest
+  maintainers:
+    - dlange@debian.org
+    - ginggs@debian.org
+    - jackyf@debian.org
+  categories:
+    - utils
+- repo: kaos
+  subrepo: apps
+  srcname: htop
+  binname: htop
+  visiblename: htop
+  version: 3.5.3
+  origversion: 3.5.3-1
+  status: newest
+  summary: Cross-platform interactive process viewer
+  maintainers:
+    - demm@kaosx.us
+  licenses:
+    - GPL
+- repo: kiss_community
+  subrepo: community
+  srcname: htop
+  visiblename: htop
+  version: 3.5.1
+  origversion: null
+  status: outdated
+  maintainers:
+    - prathamin@proton.me
 - repo: liguros_stable
   srcname: sys-process/htop
   visiblename: sys-process/htop
@@ -1006,6 +1078,17 @@
     - GPL-2+
   categories:
     - sys-process
+- repo: openindiana
+  subrepo: hipster
+  srcname: htop
+  binname: diagnostic/htop
+  visiblename: htop
+  version: 3.5.2
+  origversion: null
+  status: legacy
+  summary: htop - an interactive process viewer for Unix
+  categories:
+    - Applications/System Utilities
 - repo: liguros_develop
   srcname: sys-process/htop
   visiblename: sys-process/htop
@@ -1122,6 +1205,20 @@
     - jackyf@debian.org
   categories:
     - utils
+- repo: mx_25_testing
+  srcname: htop
+  binnames:
+    - htop
+  visiblename: htop
+  version: 3.5.3
+  origversion: 3.5.3-1~mx25+1
+  status: newest
+  maintainers:
+    - stevep@mxlinux.org
+    - ginggs@debian.org
+    - jackyf@debian.org
+  categories:
+    - utils
 - repo: nix_stable_24_05
   srcname: htop
   visiblename: htop
@@ -1207,17 +1304,6 @@
     - sandro.jaeckel@gmail.com
   licenses:
     - GPL-2.0-only
-- repo: nix_stable_25_11
-  srcname: htop-vim
-  visiblename: htop-vim
-  version: 3.4.0
-  origversion: null
-  status: outdated
-  summary: Interactive process viewer, with vim-style keybindings
-  maintainers:
-    - thiagokokada@gmail.com
-  licenses:
-    - GPL-2.0-only
 - repo: nix_stable_26_05
   srcname: htop
   visiblename: htop
@@ -1285,12 +1371,6 @@
     - thiagokokada@gmail.com
   licenses:
     - GPL-2.0-only
-- repo: pld
-  srcname: htop
-  visiblename: htop
-  version: 3.5.3
-  origversion: 3.5.3-2
-  status: newest
 - repo: nix_unstable
   srcname: htop-vim
   visiblename: htop-vim
@@ -1391,54 +1471,6 @@
     - GPLv2
   categories:
     - Unspecified
-- repo: openeuler_25_03
-  srcname: htop
-  binnames:
-    - htop
-    - htop-debuginfo
-    - htop-debugsource
-  visiblename: htop
-  version: 3.3.0
-  origversion: 3.3.0-1.oe2503
-  status: outdated
-  summary: htop - an interactive process viewer
-  licenses:
-    - GPLv2
-  categories:
-    - Unspecified
-- repo: openindiana
-  subrepo: hipster
-  srcname: htop
-  binname: diagnostic/htop
-  visiblename: htop
-  version: 3.5.1
-  origversion: null
-  status: legacy
-  summary: htop - an interactive process viewer for Unix
-  categories:
-    - Applications/System Utilities
-- repo: openindiana
-  subrepo: hipster
-  srcname: htop
-  binname: diagnostic/htop
-  visiblename: htop
-  version: 3.5.2
-  origversion: null
-  status: legacy
-  summary: htop - an interactive process viewer for Unix
-  categories:
-    - Applications/System Utilities
-- repo: openindiana
-  subrepo: hipster
-  srcname: htop
-  binname: diagnostic/htop
-  visiblename: htop
-  version: 3.5.3
-  origversion: null
-  status: newest
-  summary: htop - an interactive process viewer for Unix
-  categories:
-    - Applications/System Utilities
 - repo: openmamba
   subrepo: base
   srcname: htop
@@ -1627,7 +1659,7 @@
   categories:
     - utils
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: htop
   binnames:
     - htop
@@ -1642,7 +1674,7 @@
   categories:
     - utils
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: htop
   binnames:
     - htop
@@ -1715,6 +1747,12 @@
     - nia@netbsd.org
   categories:
     - sysutils
+- repo: pld
+  srcname: htop
+  visiblename: htop
+  version: 3.5.3
+  origversion: 3.5.3-2
+  status: newest
 - repo: ptxdist
   srcname: htop
   visiblename: htop
@@ -2037,21 +2075,6 @@
   categories:
     - universe/utils
 - repo: ubuntu_16_04
-  subrepo: xenial-updates/universe
-  srcname: htop
-  binnames:
-    - htop
-  visiblename: htop
-  version: 2.0.1
-  origversion: 2.0.1-1ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - ginggs@debian.org
-    - jackyf@debian.org
-  categories:
-    - universe/utils
-- repo: ubuntu_16_04
   subrepo: xenial/universe
   srcname: htop
   binnames:
@@ -2062,6 +2085,21 @@
   status: outdated
   maintainers:
     - dl.ml1@usrlocal.de
+    - ginggs@debian.org
+    - jackyf@debian.org
+  categories:
+    - universe/utils
+- repo: ubuntu_16_04
+  subrepo: xenial-updates/universe
+  srcname: htop
+  binnames:
+    - htop
+  visiblename: htop
+  version: 2.0.1
+  origversion: 2.0.1-1ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - ginggs@debian.org
     - jackyf@debian.org
   categories:
@@ -2233,41 +2271,3 @@
   summary: command line system monitor
   licenses:
     - GNU General Public License, version 2.0 or later
-- repo: gobolinux
-  srcname: Htop
-  visiblename: Htop
-  version: 3.3.0
-  origversion: null
-  status: outdated
-  summary: Top-like process viewer for Linux
-  licenses:
-    - GNU GPL 2
-- repo: homebrew
-  srcname: htop
-  visiblename: htop
-  version: 3.5.3
-  origversion: null
-  status: newest
-  summary: Improved top (interactive process viewer)
-- repo: kaos
-  subrepo: apps
-  srcname: htop
-  binname: htop
-  visiblename: htop
-  version: 3.5.3
-  origversion: 3.5.3-1
-  status: newest
-  summary: Cross-platform interactive process viewer
-  maintainers:
-    - demm@kaosx.us
-  licenses:
-    - GPL
-- repo: kiss_community
-  subrepo: community
-  srcname: htop
-  visiblename: htop
-  version: 3.5.1
-  origversion: null
-  status: outdated
-  maintainers:
-    - prathamin@proton.me
