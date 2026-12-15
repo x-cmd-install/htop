@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,514 · **Forks**: 678 · **Open issues**: 864 · **Contributors**: 254
+- **Stars**: 8,516 · **Forks**: 677 · **Open issues**: 864 · **Contributors**: 254
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 8 | 18 | 5 | 4 | 19 |
-| last60d | 2026-10-15 | 0 | 13 | 25 | 7 | 7 | 26 |
-| 90d | 2026-09-15 | 0 | 21 | 32 | 9 | 10 | 37 |
-| last180d | 2026-06-17 | 2 | 53 | 48 | 22 | 16 | 107 |
-| 360d | 2025-12-19 | 4 | 137 | 61 | 64 | 33 | 296 |
-| last720d | 2024-12-24 | 6 | 251 | 78 | 131 | 69 | 791 |
+| 30d | 2026-11-15 | 0 | 8 | 17 | 5 | 3 | 19 |
+| last60d | 2026-10-16 | 0 | 13 | 25 | 6 | 7 | 26 |
+| 90d | 2026-09-16 | 0 | 21 | 32 | 9 | 10 | 37 |
+| last180d | 2026-06-18 | 2 | 52 | 48 | 22 | 16 | 107 |
+| 360d | 2025-12-20 | 4 | 137 | 61 | 64 | 33 | 296 |
+| last720d | 2024-12-25 | 6 | 250 | 78 | 130 | 69 | 791 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for htop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:15:04Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:38:39Z._
