@@ -14,11 +14,11 @@ x install htop
 
 ## Code insight
 
-Total: **39,632** lines of code across **287** files in the top 5 languages.
+Total: **39,644** lines of code across **287** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 32,136 | 2,441 | 6,284 | 132 |
+| C | 32,148 | 2,443 | 6,284 | 132 |
 | CHeader | 4,977 | 1,274 | 2,119 | 151 |
 | Autoconf | 1,116 | 0 | 17 | 2 |
 | Lua | 607 | 13 | 67 | 1 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,521 · **Forks**: 679 · **Open issues**: 865 · **Contributors**: 255
+- **Stars**: 8,520 · **Forks**: 679 · **Open issues**: 865 · **Contributors**: 255
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 985 · **Open PRs**: 112 · **Closed issues**: 595 · **Open issues**: 270 · **Commits**: 4005
+- **Releases**: 22 · **Merged PRs**: 986 · **Open PRs**: 111 · **Closed issues**: 595 · **Open issues**: 270 · **Commits**: 4007
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 11 | 14 | 5 | 4 | 24 |
-| last60d | 2026-10-18 | 0 | 15 | 23 | 7 | 7 | 31 |
-| 90d | 2026-09-18 | 0 | 24 | 29 | 10 | 10 | 42 |
-| last180d | 2026-06-20 | 2 | 55 | 46 | 23 | 16 | 112 |
-| 360d | 2025-12-22 | 4 | 140 | 59 | 65 | 33 | 301 |
-| last720d | 2024-12-27 | 6 | 253 | 76 | 131 | 69 | 798 |
+| 30d | 2026-11-18 | 0 | 12 | 13 | 4 | 4 | 26 |
+| last60d | 2026-10-19 | 0 | 16 | 22 | 7 | 7 | 33 |
+| 90d | 2026-09-19 | 0 | 22 | 28 | 9 | 10 | 44 |
+| last180d | 2026-06-21 | 2 | 56 | 45 | 23 | 16 | 114 |
+| 360d | 2025-12-23 | 4 | 141 | 58 | 65 | 33 | 303 |
+| last720d | 2024-12-28 | 6 | 254 | 75 | 131 | 69 | 799 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for htop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T11:01:42Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:23:49Z._
