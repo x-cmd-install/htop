@@ -1,28 +1,42 @@
-- repo: openindiana
-  subrepo: hipster
-  srcname: htop
-  binname: diagnostic/htop
-  visiblename: htop
-  version: 3.5.3
+- repo: pkgsrc_2026_2
+  srcname: sysutils/htop
+  binname: htop
+  visiblename: sysutils/htop
+  version: 3.5.1
   origversion: null
-  status: newest
-  summary: htop - an interactive process viewer for Unix
-  categories:
-    - Applications/System Utilities
-- repo: alpine_3_18
-  subrepo: main
-  srcname: htop
-  binname: htop-doc
-  visiblename: htop-doc
-  version: 3.2.2
-  origversion: 3.2.2-r1
   status: outdated
-  summary: Interactive process viewer (documentation)
+  summary: Enhanced version of top utility
   maintainers:
-    - clandmeter@alpinelinux.org
+    - nia@netbsd.org
+  categories:
+    - sysutils
+- repo: nix_stable_25_05
+  srcname: htop
+  visiblename: htop
+  version: 3.4.1
+  origversion: null
+  status: outdated
+  summary: Interactive process viewer
+  maintainers:
+    - rob.vermaas@gmail.com
+    - ricky@elrod.me
+    - sandro.jaeckel@gmail.com
   licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_25_11
+    - GPL-2.0-only
+- repo: apertis_v2027
+  subrepo: v2027dev1/development
+  srcname: htop
+  binnames:
+    - htop
+  visiblename: htop
+  version: 3.4.1
+  origversion: 3.4.1-5+apertis0
+  status: outdated
+  maintainers:
+    - dlange@debian.org
+    - ginggs@debian.org
+    - jackyf@debian.org
+- repo: nix_stable_25_05
   srcname: htop-vim
   visiblename: htop-vim
   version: 3.4.0
@@ -77,7 +91,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   licenses:
     - GPL-2.0-or-later
@@ -94,6 +108,19 @@
     - clandmeter@alpinelinux.org
   licenses:
     - GPL-2.0-or-later
+- repo: alpine_3_18
+  subrepo: main
+  srcname: htop
+  binname: htop-doc
+  visiblename: htop-doc
+  version: 3.2.2
+  origversion: 3.2.2-r1
+  status: outdated
+  summary: Interactive process viewer (documentation)
+  maintainers:
+    - clandmeter@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
 - repo: alpine_3_19
   subrepo: main
   srcname: htop
@@ -231,12 +258,23 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-r0
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   maintainers:
     - miyopan@e.email
   licenses:
     - GPL-2.0-or-later
+- repo: arch
+  subrepo: extra
+  srcname: htop
+  binname: htop
+  visiblename: htop
+  version: 3.5.3
+  origversion: 3.5.3-1
+  status: outdated
+  summary: Interactive process viewer
+  licenses:
+    - GPL
 - repo: alpine_3_24
   subrepo: main
   srcname: htop
@@ -244,53 +282,38 @@
   visiblename: htop-doc
   version: 3.5.3
   origversion: 3.5.3-r0
-  status: newest
-  summary: Interactive process viewer (documentation)
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: main
-  srcname: htop
-  binname: htop
-  visiblename: htop
-  version: 3.5.3
-  origversion: 3.5.3-r0
-  status: newest
-  summary: Interactive process viewer
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: main
-  srcname: htop
-  binname: htop-doc
-  visiblename: htop-doc
-  version: 3.5.3
-  origversion: 3.5.3-r0
-  status: newest
-  summary: Interactive process viewer (documentation)
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - GPL-2.0-or-later
-- repo: openeuler_25_03
-  srcname: htop
-  binnames:
-    - htop
-    - htop-debuginfo
-    - htop-debugsource
-  visiblename: htop
-  version: 3.3.0
-  origversion: 3.3.0-1.oe2503
   status: outdated
-  summary: htop - an interactive process viewer
+  summary: Interactive process viewer (documentation)
+  maintainers:
+    - miyopan@e.email
   licenses:
-    - GPLv2
-  categories:
-    - Unspecified
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: htop
+  binname: htop
+  visiblename: htop
+  version: 3.5.3
+  origversion: 3.5.3-r0
+  status: outdated
+  summary: Interactive process viewer
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: htop
+  binname: htop-doc
+  visiblename: htop-doc
+  version: 3.5.3
+  origversion: 3.5.3-r0
+  status: outdated
+  summary: Interactive process viewer (documentation)
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - GPL-2.0-or-later
 - repo: alpine_edge
   subrepo: main
   srcname: htop
@@ -298,7 +321,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-r0
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   maintainers:
     - miyopan@e.email
@@ -311,7 +334,7 @@
   visiblename: htop-doc
   version: 3.5.3
   origversion: 3.5.3-r0
-  status: newest
+  status: outdated
   summary: Interactive process viewer (documentation)
   maintainers:
     - miyopan@e.email
@@ -343,7 +366,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-alt1
-  status: newest
+  status: outdated
   summary: Interactive ncurses-based process viewer for Linux
   maintainers:
     - oddity@altlinux.org
@@ -391,23 +414,12 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   summary: Top-like interactive process viewer
   maintainers:
     - fallback-mnt-aosc@repology
   categories:
     - utils
-- repo: epel_7
-  srcname: htop
-  visiblename: htop
-  version: 2.2.0
-  origversion: 2.2.0-3.el7
-  status: outdated
-  summary: Interactive process viewer
-  licenses:
-    - GPLv2+
-  categories:
-    - Unspecified
 - repo: apertis_v2023
   subrepo: v2023/development
   srcname: htop
@@ -460,30 +472,6 @@
     - dlange@debian.org
     - ginggs@debian.org
     - jackyf@debian.org
-- repo: apertis_v2027
-  subrepo: v2027dev1/development
-  srcname: htop
-  binnames:
-    - htop
-  visiblename: htop
-  version: 3.4.1
-  origversion: 3.4.1-5+apertis0
-  status: outdated
-  maintainers:
-    - dlange@debian.org
-    - ginggs@debian.org
-    - jackyf@debian.org
-- repo: arch
-  subrepo: extra
-  srcname: htop
-  binname: htop
-  visiblename: htop
-  version: 3.5.3
-  origversion: 3.5.3-1
-  status: newest
-  summary: Interactive process viewer
-  licenses:
-    - GPL
 - repo: aur
   srcname: htop-git
   binname: htop-git
@@ -503,7 +491,7 @@
   visiblename: htop-solarized
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   summary: Interactive process viewer with solarized colorscheme patch
   maintainers:
     - zootboy@aur
@@ -515,7 +503,7 @@
   visiblename: htop-vim
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   summary: Interactive process viewer with a Vim keybindings patch
   maintainers:
     - dawidpotocki@aur
@@ -552,7 +540,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   licenses:
     - GPL
@@ -563,7 +551,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-r0
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   licenses:
     - GPL-2.0-only
@@ -574,7 +562,7 @@
   visiblename: htop-man
   version: 3.5.3
   origversion: 3.5.3-r0
-  status: newest
+  status: outdated
   summary: Interactive process viewer (manual pages)
   licenses:
     - GPL-2.0-only
@@ -583,7 +571,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: htop is an interactive process viewer for Unix systems.
   licenses:
     - BSD and GPL-2
@@ -603,7 +591,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: An interactive process viewer
   maintainers:
     - tbier@posteo.de
@@ -660,7 +648,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   maintainers:
     - dlange@debian.org
     - ginggs@debian.org
@@ -675,7 +663,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   maintainers:
     - dlange@debian.org
     - ginggs@debian.org
@@ -735,13 +723,24 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   maintainers:
     - dlange@debian.org
     - ginggs@debian.org
     - jackyf@debian.org
   categories:
     - utils
+- repo: epel_7
+  srcname: htop
+  visiblename: htop
+  version: 2.2.0
+  origversion: 2.2.0-3.el7
+  status: outdated
+  summary: Interactive process viewer
+  licenses:
+    - GPLv2+
+  categories:
+    - Unspecified
 - repo: epel_8
   srcname: htop
   visiblename: htop
@@ -789,7 +788,7 @@
   visiblename: sys-process/htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: An interactive process viewer for Linux
   maintainers:
     - fallback-mnt-exherbo@repology
@@ -867,6 +866,18 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
+- repo: vaur
+  srcname: htop-vim
+  binname: htop-vim
+  visiblename: htop-vim
+  version: 3.5.3
+  origversion: 3.5.3-1
+  status: outdated
+  summary: Interactive process viewer with a Vim keybindings patch
+  maintainers:
+    - dawidpotocki@aur
+  licenses:
+    - GPL-2.0-or-later
 - repo: fedora_44
   subrepo: release
   srcname: htop
@@ -889,7 +900,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1.fc45
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   licenses:
     - GPL-2.0-or-later
@@ -903,30 +914,19 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1.fc46
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   licenses:
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: openindiana
-  subrepo: hipster
-  srcname: htop
-  binname: diagnostic/htop
-  visiblename: htop
-  version: 3.5.1
-  origversion: null
-  status: legacy
-  summary: htop - an interactive process viewer for Unix
-  categories:
-    - Applications/System Utilities
 - repo: freebsd
   srcname: sysutils/htop
   binname: htop
   visiblename: sysutils/htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Better top(1) - interactive process viewer
   maintainers:
     - gaod@hychen.org
@@ -950,7 +950,7 @@
   visiblename: sys-process/htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   maintainers:
     - base-system@gentoo.org
@@ -964,7 +964,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Interactive process viewer
 - repo: gobolinux
   srcname: Htop
@@ -980,7 +980,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Improved top (interactive process viewer)
 - repo: homebrew
   srcname: htop
@@ -997,7 +997,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   maintainers:
     - dlange@debian.org
     - ginggs@debian.org
@@ -1011,7 +1011,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   summary: Cross-platform interactive process viewer
   maintainers:
     - demm@kaosx.us
@@ -1039,6 +1039,17 @@
     - GPL-2+
   categories:
     - sys-process
+- repo: nix_stable_24_11
+  srcname: htop-vim
+  visiblename: htop-vim-unstable
+  version: "2023-02-16"
+  origversion: null
+  status: untrusted
+  summary: Interactive process viewer for Linux, with vim-style keybindings
+  maintainers:
+    - thiagokokada@gmail.com
+  licenses:
+    - GPL-2.0-only
 - repo: liguros_stable
   srcname: sys-process/htop
   visiblename: sys-process/htop
@@ -1078,17 +1089,6 @@
     - GPL-2+
   categories:
     - sys-process
-- repo: openindiana
-  subrepo: hipster
-  srcname: htop
-  binname: diagnostic/htop
-  visiblename: htop
-  version: 3.5.2
-  origversion: null
-  status: legacy
-  summary: htop - an interactive process viewer for Unix
-  categories:
-    - Applications/System Utilities
 - repo: liguros_develop
   srcname: sys-process/htop
   visiblename: sys-process/htop
@@ -1107,7 +1107,7 @@
   visiblename: sys-process/htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   maintainers:
     - base-system@gentoo.org
@@ -1121,7 +1121,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: an interactive text-mode process viewer for Unix
   maintainers:
     - cal@macports
@@ -1152,7 +1152,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1.mga11
-  status: newest
+  status: outdated
   summary: Interactive text-mode process viewer for Linux
   licenses:
     - GPLv2+
@@ -1165,7 +1165,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   licenses:
     - GPL
@@ -1176,7 +1176,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   licenses:
     - GPL
@@ -1187,7 +1187,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   licenses:
     - GPL
@@ -1198,7 +1198,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1~mx23+1
-  status: newest
+  status: outdated
   maintainers:
     - stevep@mxlinux.org
     - ginggs@debian.org
@@ -1212,7 +1212,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1~mx25+1
-  status: newest
+  status: outdated
   maintainers:
     - stevep@mxlinux.org
     - ginggs@debian.org
@@ -1256,41 +1256,6 @@
     - sandro.jaeckel@gmail.com
   licenses:
     - GPL-2.0-only
-- repo: nix_stable_24_11
-  srcname: htop-vim
-  visiblename: htop-vim-unstable
-  version: "2023-02-16"
-  origversion: null
-  status: untrusted
-  summary: Interactive process viewer for Linux, with vim-style keybindings
-  maintainers:
-    - thiagokokada@gmail.com
-  licenses:
-    - GPL-2.0-only
-- repo: nix_stable_25_05
-  srcname: htop
-  visiblename: htop
-  version: 3.4.1
-  origversion: null
-  status: outdated
-  summary: Interactive process viewer
-  maintainers:
-    - rob.vermaas@gmail.com
-    - ricky@elrod.me
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - GPL-2.0-only
-- repo: nix_stable_25_05
-  srcname: htop-vim
-  visiblename: htop-vim
-  version: 3.4.0
-  origversion: null
-  status: outdated
-  summary: Interactive process viewer, with vim-style keybindings
-  maintainers:
-    - thiagokokada@gmail.com
-  licenses:
-    - GPL-2.0-only
 - repo: nix_stable_25_11
   srcname: htop
   visiblename: htop
@@ -1304,6 +1269,17 @@
     - sandro.jaeckel@gmail.com
   licenses:
     - GPL-2.0-only
+- repo: nix_stable_25_11
+  srcname: htop-vim
+  visiblename: htop-vim
+  version: 3.4.0
+  origversion: null
+  status: outdated
+  summary: Interactive process viewer, with vim-style keybindings
+  maintainers:
+    - thiagokokada@gmail.com
+  licenses:
+    - GPL-2.0-only
 - repo: nix_stable_26_05
   srcname: htop
   visiblename: htop
@@ -1337,7 +1313,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   maintainers:
     - rob.vermaas@gmail.com
@@ -1350,7 +1326,7 @@
   visiblename: htop-vim
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Interactive process viewer, with vim-style keybindings
   maintainers:
     - rob.vermaas@gmail.com
@@ -1363,7 +1339,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   maintainers:
     - rob.vermaas@gmail.com
@@ -1376,7 +1352,7 @@
   visiblename: htop-vim
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Interactive process viewer, with vim-style keybindings
   maintainers:
     - rob.vermaas@gmail.com
@@ -1390,7 +1366,7 @@
   visiblename: sysutils/htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: interactive process viewer
   maintainers:
     - ports@openbsd.org
@@ -1471,6 +1447,54 @@
     - GPLv2
   categories:
     - Unspecified
+- repo: openeuler_25_03
+  srcname: htop
+  binnames:
+    - htop
+    - htop-debuginfo
+    - htop-debugsource
+  visiblename: htop
+  version: 3.3.0
+  origversion: 3.3.0-1.oe2503
+  status: outdated
+  summary: htop - an interactive process viewer
+  licenses:
+    - GPLv2
+  categories:
+    - Unspecified
+- repo: openindiana
+  subrepo: hipster
+  srcname: htop
+  binname: diagnostic/htop
+  visiblename: htop
+  version: 3.5.1
+  origversion: null
+  status: legacy
+  summary: htop - an interactive process viewer for Unix
+  categories:
+    - Applications/System Utilities
+- repo: openindiana
+  subrepo: hipster
+  srcname: htop
+  binname: diagnostic/htop
+  visiblename: htop
+  version: 3.5.2
+  origversion: null
+  status: legacy
+  summary: htop - an interactive process viewer for Unix
+  categories:
+    - Applications/System Utilities
+- repo: openindiana
+  subrepo: hipster
+  srcname: htop
+  binname: diagnostic/htop
+  visiblename: htop
+  version: 3.5.3
+  origversion: null
+  status: outdated
+  summary: htop - an interactive process viewer for Unix
+  categories:
+    - Applications/System Utilities
 - repo: openmamba
   subrepo: base
   srcname: htop
@@ -1479,7 +1503,23 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1mamba
-  status: newest
+  status: outdated
+  summary: An interactive process viewer for Linux
+  maintainers:
+    - silvan@openmamba.org
+  licenses:
+    - GPL
+  categories:
+    - System/Tools
+- repo: openmamba
+  subrepo: devel-makedist
+  srcname: htop
+  binnames:
+    - htop
+  visiblename: htop
+  version: 3.5.3
+  origversion: 3.5.3-2mamba
+  status: outdated
   summary: An interactive process viewer for Linux
   maintainers:
     - silvan@openmamba.org
@@ -1511,7 +1551,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   summary: Interactive text-mode process viewer for Linux
   maintainers:
     - bero@lindev.ch
@@ -1527,7 +1567,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   summary: Interactive text-mode process viewer for Linux
   maintainers:
     - bero@lindev.ch
@@ -1535,18 +1575,6 @@
     - GPLv2+
   categories:
     - Monitoring
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: htop
-  visiblename: htop
-  version: 3.2.2
-  origversion: 3.2.2-bp155.1.5
-  status: legacy
-  summary: An Interactive text-mode Process Viewer for Linux
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - System/Monitoring
 - repo: opensuse_leap_15_5
   subrepo: updates/backports
   srcname: htop
@@ -1559,18 +1587,18 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: opensuse_leap_15_6
+- repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: htop
   visiblename: htop
-  version: 3.3.0
-  origversion: 3.3.0-bp156.1.1
+  version: 3.2.2
+  origversion: 3.2.2-bp155.1.5
   status: legacy
   summary: An Interactive text-mode Process Viewer for Linux
   licenses:
     - GPL-2.0-or-later
   categories:
-    - Unspecified
+    - System/Monitoring
 - repo: opensuse_leap_15_6
   subrepo: updates/backports
   srcname: htop
@@ -1595,6 +1623,18 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: htop
+  visiblename: htop
+  version: 3.3.0
+  origversion: 3.3.0-bp156.1.1
+  status: legacy
+  summary: An Interactive text-mode Process Viewer for Linux
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Unspecified
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: htop
@@ -1604,8 +1644,8 @@
     - htop-debugsource
   visiblename: htop
   version: 3.5.3
-  origversion: 3.5.3-1.1
-  status: newest
+  origversion: 3.5.3-1.2
+  status: outdated
   summary: An Interactive text-mode Process Viewer for Linux
   licenses:
     - GPL-2.0-or-later
@@ -1630,7 +1670,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-r1
-  status: newest
+  status: outdated
   maintainers:
     - champetier.etienne@gmail.com
   categories:
@@ -1693,7 +1733,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1pclos2026
-  status: newest
+  status: outdated
   summary: Interactive text-mode process viewer for Linux
   categories:
     - Monitoring
@@ -1703,7 +1743,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: An interactive process viewer for Linux.
   maintainers:
     - admins@pisilinux.org
@@ -1711,18 +1751,6 @@
     - GPL-2
   categories:
     - app:console
-- repo: pkgsrc_2026_2
-  srcname: sysutils/htop
-  binname: htop
-  visiblename: sysutils/htop
-  version: 3.5.1
-  origversion: null
-  status: outdated
-  summary: Enhanced version of top utility
-  maintainers:
-    - nia@netbsd.org
-  categories:
-    - sysutils
 - repo: pkgsrc_2026_3
   srcname: sysutils/htop
   binname: htop
@@ -1752,7 +1780,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-2
-  status: newest
+  status: outdated
 - repo: ptxdist
   srcname: htop
   visiblename: htop
@@ -1829,7 +1857,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   maintainers:
     - dlange@debian.org
     - ginggs@debian.org
@@ -1842,7 +1870,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Interactive process viewer for Unix
   maintainers:
     - fallback-mnt-ravenports@repology
@@ -1876,7 +1904,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   summary: Interactive text-mode process viewer for Linux
   maintainers:
     - alexander@mezon.ru
@@ -1889,7 +1917,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: An interactive process viewer.
   maintainers:
     - uglyside@yandex.ru
@@ -1910,7 +1938,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - volkerdi@slackware.com
 - repo: slackware64_15_0
@@ -1928,7 +1956,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - volkerdi@slackware.com
 - repo: slackwarearm_15_0
@@ -1958,9 +1986,9 @@
   srcname: htop
   binname: htop
   visiblename: htop
-  version: 3.1.2-1
+  version: 3.5.3-1
   origversion: null
-  status: outdated
+  status: newest
   summary: Interactive process viewer.
   maintainers:
     - pankso@slitaz.org
@@ -1974,7 +2002,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: htop (interactive process viewer for Linux)
   maintainers:
     - harvey@getsol.us
@@ -1988,7 +2016,7 @@
   visiblename: htop-dbginfo
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Debug symbols for htop
   maintainers:
     - harvey@getsol.us
@@ -1999,7 +2027,7 @@
 - repo: spack
   srcname: htop
   visiblename: htop
-  version: 3.4.1
+  version: 3.5.3
   origversion: null
   status: outdated
   maintainers:
@@ -2012,7 +2040,7 @@
   visiblename: bin/htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -2023,7 +2051,7 @@
   visiblename: bin/htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -2034,7 +2062,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-2
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   maintainers:
     - starkos@disroot.org
@@ -2043,7 +2071,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: An interactive process viewer for Linux
   maintainers:
     - baldzius@gmail.com
@@ -2057,7 +2085,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Interactive process viewer for Linux
   maintainers:
     - termux@github
@@ -2217,7 +2245,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   maintainers:
     - dlange@debian.org
     - ginggs@debian.org
@@ -2232,13 +2260,62 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   maintainers:
     - dlange@debian.org
     - ginggs@debian.org
     - jackyf@debian.org
   categories:
     - utils
+- repo: vaur
+  srcname: htop-git
+  binname: htop-git
+  visiblename: htop-git
+  version: 3.3.0.r64.gef6658c2
+  origversion: 1:3.3.0.r64.gef6658c2-1
+  status: rolling
+  summary: Interactive text-mode process viewer
+  maintainers:
+    - yar@aur
+    - zhimsel@aur
+  licenses:
+    - GPL-2.0-or-later
+- repo: vaur
+  srcname: htop-solarized
+  binname: htop-solarized
+  visiblename: htop-solarized
+  version: 3.5.3
+  origversion: 3.5.3-1
+  status: outdated
+  summary: Interactive process viewer with solarized colorscheme patch
+  maintainers:
+    - zootboy@aur
+  licenses:
+    - GPL
+- repo: vaur
+  srcname: htop-vim-git
+  binname: htop-vim-git
+  visiblename: htop-vim-git
+  version: 3.3.0.20.g32cb3027
+  origversion: 1:3.3.0.20.g32cb3027-1
+  status: rolling
+  summary: Interactive text-mode process viewer. Patched for vim keybindings
+  maintainers:
+    - koffeinflummi@aur
+  licenses:
+    - GPL
+- repo: vaur
+  srcname: htop-vim-solarized-git
+  binname: htop-vim-solarized-git
+  visiblename: htop-vim-solarized-git
+  version: 3.3.0.r31.g4feac8e7
+  origversion: 3.3.0.r31.g4feac8e7-1
+  status: rolling
+  summary: Interactive process viewer with solarized and vim keybindings patch
+  maintainers:
+    - bryanvalente@aur
+  licenses:
+    - GPL
 - repo: void_x86_64
   subrepo: x86_64
   srcname: htop
@@ -2246,7 +2323,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3_1
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   maintainers:
     - leah@vuxu.org
@@ -2258,16 +2335,7 @@
   visiblename: htop
   version: 3.5.3
   origversion: 3.5.3-1
-  status: newest
+  status: outdated
   summary: Interactive process viewer
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q1940220
-  visiblename: htop
-  version: 3.5.3
-  origversion: null
-  status: newest
-  summary: command line system monitor
-  licenses:
-    - GNU General Public License, version 2.0 or later
