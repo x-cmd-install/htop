@@ -48,7 +48,7 @@ x install htop
 
 ## 流行度
 
-- **Star**: 8,540 · **Fork**: 687 · **开放 issue**: 867 · **贡献者**: 257
+- **Star**: 8,542 · **Fork**: 688 · **开放 issue**: 867 · **贡献者**: 257
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install htop
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 9 | 11 | 0 | 5 | 24 |
-| last60d | 2026-11-01 | 0 | 17 | 23 | 6 | 8 | 35 |
-| 90d | 2026-10-02 | 0 | 21 | 30 | 9 | 11 | 44 |
-| last180d | 2026-07-04 | 2 | 54 | 47 | 21 | 18 | 110 |
-| 360d | 2026-01-05 | 4 | 141 | 59 | 63 | 34 | 302 |
-| last720d | 2025-01-10 | 6 | 253 | 78 | 129 | 70 | 799 |
+| 30d | 2026-12-02 | 0 | 9 | 10 | 0 | 5 | 24 |
+| last60d | 2026-11-02 | 0 | 17 | 23 | 6 | 8 | 35 |
+| 90d | 2026-10-03 | 0 | 21 | 29 | 9 | 11 | 44 |
+| last180d | 2026-07-05 | 2 | 54 | 47 | 21 | 18 | 110 |
+| 360d | 2026-01-06 | 4 | 140 | 59 | 63 | 34 | 302 |
+| last720d | 2025-01-11 | 6 | 253 | 78 | 129 | 70 | 799 |
 
 ## Release 资产
 
@@ -71,25 +71,6 @@ x install htop
 |------|-----:|----------|
 | [htop-3.5.3.tar.xz](https://github.com/htop-dev/htop/releases/download/3.5.3/htop-3.5.3.tar.xz) | 464.5 KiB | `other` |
 | [htop-3.5.3.tar.xz.sha256](https://github.com/htop-dev/htop/releases/download/3.5.3/htop-3.5.3.tar.xz.sha256) | 84 B | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/htop) 上共有 **182** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**161** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `3.5.3` | ⚠️ outdated |
-| Debian 14 | `3.5.3` | ⚠️ outdated |
-| Debian 13 | `3.4.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.4.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.3.0` | ⚠️ outdated |
-| Arch | `3.5.3` | ⚠️ outdated |
-| Homebrew | `3.5.3` | ⚠️ outdated |
-| Fedora rawhide | `3.5.3` | ⚠️ outdated |
-| Nix unstable | `3.5.3` | ⚠️ outdated |
-| Void | `3.5.3` | ⚠️ outdated |
-| Alpine edge | `3.5.3` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.5.3` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -100,4 +81,4 @@ htop 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:28:53Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:45:14Z._

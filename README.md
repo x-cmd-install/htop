@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,540 · **Forks**: 687 · **Open issues**: 867 · **Contributors**: 257
+- **Stars**: 8,542 · **Forks**: 688 · **Open issues**: 867 · **Contributors**: 257
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 9 | 11 | 0 | 5 | 24 |
-| last60d | 2026-11-01 | 0 | 17 | 23 | 6 | 8 | 35 |
-| 90d | 2026-10-02 | 0 | 21 | 30 | 9 | 11 | 44 |
-| last180d | 2026-07-04 | 2 | 54 | 47 | 21 | 18 | 110 |
-| 360d | 2026-01-05 | 4 | 141 | 59 | 63 | 34 | 302 |
-| last720d | 2025-01-10 | 6 | 253 | 78 | 129 | 70 | 799 |
+| 30d | 2026-12-02 | 0 | 9 | 10 | 0 | 5 | 24 |
+| last60d | 2026-11-02 | 0 | 17 | 23 | 6 | 8 | 35 |
+| 90d | 2026-10-03 | 0 | 21 | 29 | 9 | 11 | 44 |
+| last180d | 2026-07-05 | 2 | 54 | 47 | 21 | 18 | 110 |
+| 360d | 2026-01-06 | 4 | 140 | 59 | 63 | 34 | 302 |
+| last720d | 2025-01-11 | 6 | 253 | 78 | 129 | 70 | 799 |
 
 ## Release assets
 
@@ -71,25 +71,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [htop-3.5.3.tar.xz](https://github.com/htop-dev/htop/releases/download/3.5.3/htop-3.5.3.tar.xz) | 464.5 KiB | `other` |
 | [htop-3.5.3.tar.xz.sha256](https://github.com/htop-dev/htop/releases/download/3.5.3/htop-3.5.3.tar.xz.sha256) | 84 B | `other` |
-
-## Distribution status
-
-Reported by **182** distros on [repology.org](https://repology.org/project/htop). **1** are ✅ on the latest upstream release, **161** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.5.3` | ⚠️ outdated |
-| Debian 14 | `3.5.3` | ⚠️ outdated |
-| Debian 13 | `3.4.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.4.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.3.0` | ⚠️ outdated |
-| Arch | `3.5.3` | ⚠️ outdated |
-| Homebrew | `3.5.3` | ⚠️ outdated |
-| Fedora rawhide | `3.5.3` | ⚠️ outdated |
-| Nix unstable | `3.5.3` | ⚠️ outdated |
-| Void | `3.5.3` | ⚠️ outdated |
-| Alpine edge | `3.5.3` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.5.3` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -100,4 +81,4 @@ Install metadata for htop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:28:53Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:45:13Z._
